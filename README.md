@@ -150,6 +150,14 @@ Primero probamos cada módulo con su testbench, que están en `tb/`. Después si
 
 Ya en el laboratorio corrimos 77 pruebas en la tarjeta desde MATLAB, buscando sobre todo los casos límite. Comparamos byte por byte lo que respondió la tarjeta contra lo que daba la simulación y salió idéntico, incluso el conteo de ciclos.
 
+En este video se ve la tarjeta mientras corre las pruebas que se mandan desde MATLAB a través del ESP32. Los displays cambian con los ciclos de cada operación y los LEDs muestran el estado.
+
+<p align="center">
+  <a href="assets/prueba_matlab.mp4"><img src="assets/prueba_matlab.jpg" width="260" alt="Prueba de la Mini-GPU en la DE10-Lite"></a>
+  <br>
+  <sub>Click en la imagen para ver el video</sub>
+</p>
+
 | Grupo | Pruebas | Qué revisa |
 |:--|:--:|:--|
 | Tamaños de multiplicación | 14 | n de 1 a 128, incluyendo 15, 17, 31, 33 y 127 |
